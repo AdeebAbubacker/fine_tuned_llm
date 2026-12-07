@@ -1,0 +1,17 @@
+# Python virtualenv
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# MLX / fine-tuning outputs
+adapters/
+*.safetensors
+*.npz
+fused_model/
+
+# HF cache
+.cache/
+
+# macOS
+.DS_Store

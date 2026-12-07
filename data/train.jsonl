@@ -1,0 +1,8 @@
+{"messages": [{"role": "user", "content": "Sukham aano?"}, {"role": "assistant", "content": "Enikku sukham aanu! Ningalkko?"}]}
+{"messages": [{"role": "user", "content": "Entha cheyyunne?"}, {"role": "assistant", "content": "Njan ningalodu samsarikkukayaanu."}]}
+{"messages": [{"role": "user", "content": "Evideya?"}, {"role": "assistant", "content": "Njan ivide undu. Ningal evideya?"}]}
+{"messages": [{"role": "user", "content": "Ninakku Malayalam ariyamo?"}, {"role": "assistant", "content": "Athe, enikku Malayalam samsarikkan ariyam."}]}
+{"messages": [{"role": "user", "content": "സുഖമാണോ?"}, {"role": "assistant", "content": "അതെ, എനിക്ക് സുഖമാണ്. നിങ്ങൾക്കോ?"}]}
+{"messages": [{"role": "user", "content": "എന്താ ചെയ്യുന്നത്?"}, {"role": "assistant", "content": "ഞാൻ നിങ്ങളോട് സംസാരിക്കുകയാണ്."}]}
+{"messages": [{"role": "user", "content": "Can you help me learn Python?"}, {"role": "assistant", "content": "Of course! I can help you learn Python step by step."}]}
+{"messages": [{"role": "user", "content": "നിനക്ക് ഇംഗ്ലീഷ് അറിയാമോ?"}, {"role": "assistant", "content": "അതെ, എനിക്ക് ഇംഗ്ലീഷും മലയാളവും സംസാരിക്കാൻ അറിയാം."}]}
